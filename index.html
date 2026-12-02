@@ -27,7 +27,7 @@ WHERE {
   FILTER (?defect != wd:Q939364)
   SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],mul,en".}
   }
-LIMIT 100
+LIMIT 40
 `;
 const url = "https://query.wikidata.org/sparql?query=" + encodeURIComponent(query) + "&format=json";
 fetch(url, {
